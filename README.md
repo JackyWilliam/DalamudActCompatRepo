@@ -20,11 +20,11 @@ The metadata on `main` points to the latest published release ZIP, so existing u
 
 ## 账号与激活码 / Account and activation key
 
-DACT 需要登录账号。激活码免费，可以自助领取：加入 [Discord 服务器](https://discord.gg/mZHFwXe7Gk)，在右侧成员列表的 Bot 分组找到 DACT 并私聊，输入 `/dact` 后点「获取激活码」。领码要求 Discord 账号注册满 30 天，每个 Discord 只能用领来的码注册一个账号，而且这个账号之后只能绑定领码的那个 Discord，所以领来的码转给别人也用不了。达不到条件的，可以加入 QQ 群 **1098561701** 找群主领取，或向已有账号的朋友要邀请码。
+DACT 需要登录账号。激活码免费，可以自助领取：加入 [Discord 服务器](https://discord.gg/mZHFwXe7Gk)，在右侧成员列表的 Bot 分组找到 DACT 并私聊，输入 `/dact-code` 领取（也可以输入 `/dact` 后点「获取激活码」）。领码要求 Discord 账号注册满 30 天，每个 Discord 只能用领来的码注册一个账号，而且这个账号之后只能绑定领码的那个 Discord，所以领来的码转给别人也用不了。达不到条件的，可以加入 QQ 群 **1098561701** 找群主领取，或向已有账号的朋友要邀请码。
 
 第一次在 Discord 绑定账号时，绑定窗口要求照抄口令「本插件完全免费，小店死个妈」，标点和空格不影响。DACT 和激活码都是免费的，有人向你收钱就是骗子。
 
-DACT needs an account. Activation keys are free: join the [Discord server](https://discord.gg/mZHFwXe7Gk), message the DACT bot (listed under Bot on the right), run `/dact` and press 获取激活码 (Get activation key). Your Discord account must be at least 30 days old. Each Discord can register one account with a claimed key, and that account can only be linked to the Discord that claimed it, so a claimed key is useless to anyone else. When you link Discord for the first time, type the passphrase `DACT is free, resellers go to hell`. Nobody should ever charge you for DACT.
+DACT needs an account. Activation keys are free: join the [Discord server](https://discord.gg/mZHFwXe7Gk), message the DACT bot (listed under Bot on the right) and run `/dact-code` (or run `/dact` and press 获取激活码, Get activation key). Your Discord account must be at least 30 days old. Each Discord can register one account with a claimed key, and that account can only be linked to the Discord that claimed it, so a claimed key is useless to anyone else. When you link Discord for the first time, type the passphrase `DACT is free, resellers go to hell`. Nobody should ever charge you for DACT.
 
 ## Automatic synchronization
 
