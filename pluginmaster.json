@@ -37,5 +37,24 @@
     "Changelog": "首次发布独立卫月修复插件：内置已验证核心包，备份与失败回滚，保留账号、皮肤和触发器配置。",
     "CanUnloadAsync": true,
     "IconUrl": "https://raw.githubusercontent.com/JackyWilliam/DalamudActCompatRepo/main/act-logo-512.png"
+  },
+  {
+    "Author": "John Smith",
+    "Name": "NewFolder3 (Early Adaptation)",
+    "InternalName": "NewFolder3",
+    "AssemblyVersion": "0.7.55.2401",
+    "Description": "Unofficial early-adaptation build of NewFolder3 0.7.55.24 for game version 2026.11.25 (7.58), built from the public GPL-3.0 source. It updates two native signatures that no longer resolve after the patch and made the plugin fail to load. The official online detailed-map catalog and telemetry are not part of the public source and are not included. Remove the official NewFolder3 before installing, and switch back once the original author publishes an update.",
+    "Punchline": "Unofficial early adaptation of NewFolder3 for patch 7.58.",
+    "RepoUrl": "https://github.com/JackyWilliam/NewFolder3",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/JackyWilliam/NewFolder3/releases/download/v0.7.55.2401/NewFolder3.zip",
+    "DownloadLinkUpdate": "https://github.com/JackyWilliam/NewFolder3/releases/download/v0.7.55.2401/NewFolder3.zip",
+    "LastUpdate": 1796369125000,
+    "Changelog": "v0.7.55.2401 Based on upstream 0.7.55.24. Updated two native signatures that no longer resolve on client 2026.11.25 and made the plugin fail to load; disabled an unused status hook whose signature is outdated. Not yet verified in game.",
+    "CanUnloadAsync": false,
+    "IconUrl": "https://raw.githubusercontent.com/JackyWilliam/NewFolder3/main/icon.png"
   }
 ]
