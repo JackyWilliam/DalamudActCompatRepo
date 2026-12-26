@@ -61,7 +61,7 @@
     "Author": "raynording",
     "Name": "FFUI",
     "InternalName": "EorzeaUi",
-    "AssemblyVersion": "0.6.8.0",
+    "AssemblyVersion": "0.6.8.1",
     "Description": "用你本机游戏里的界面贴图绘制卫月窗口的边框、按钮、进度条、下拉栏、标签页、复选框和滑条，外观与 DACT 的艾欧泽亚皮肤一致；并重新排版插件安装器、卫月设置、日志窗口和标题菜单。按 Ctrl+Shift+T 打开快捷搜索，查找插件、设置和命令；装了 DACT 时也能直接调用它的功能。输入 /ffui 开关。目前只在国服卫月上测试过。",
     "Punchline": "把所有卫月窗口换成 FF14 原版界面的样子",
     "RepoUrl": "https://github.com/JackyWilliam/DalamudActCompat",
@@ -70,10 +70,10 @@
     "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/ffui-v0.6.8.0/EorzeaUi-0.6.8.0.zip",
-    "DownloadLinkUpdate": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/ffui-v0.6.8.0/EorzeaUi-0.6.8.0.zip",
-    "LastUpdate": 1798299645566,
-    "Changelog": "v0.6.8.0 首次发布：卫月和其他插件的窗口换成 FF14 原版界面的样子；插件安装器、卫月设置、日志窗口和标题菜单重新排版；快捷搜索（Ctrl+Shift+T）能找插件、设置和命令，认拼音，也能调用 DACT 的功能；文字按底色自动换深浅。目前只在国服卫月上测试过。",
+    "DownloadLinkInstall": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/ffui-v0.6.8.1/EorzeaUi-0.6.8.1.zip",
+    "DownloadLinkUpdate": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/ffui-v0.6.8.1/EorzeaUi-0.6.8.1.zip",
+    "LastUpdate": 1798300669350,
+    "Changelog": "v0.6.8.1：按“启用状态”排序时，刚装好或刚启用的插件不再留在最底下；插件安装器的搜索框右端加了清空用的小叉；“按来源仓库分组”改为默认不勾选，需要时在“筛选”里勾上；安装后会显示 FFUI 自己的图标。目前只在国服卫月上测试过。",
     "CanUnloadAsync": false,
     "IconUrl": "https://raw.githubusercontent.com/JackyWilliam/DalamudActCompatRepo/main/ffui-logo-512.png"
   }
