@@ -74,6 +74,7 @@
     "DownloadLinkUpdate": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/ffui-v0.6.8.0/EorzeaUi-0.6.8.0.zip",
     "LastUpdate": 1798299645566,
     "Changelog": "v0.6.8.0 首次发布：卫月和其他插件的窗口换成 FF14 原版界面的样子；插件安装器、卫月设置、日志窗口和标题菜单重新排版；快捷搜索（Ctrl+Shift+T）能找插件、设置和命令，认拼音，也能调用 DACT 的功能；文字按底色自动换深浅。目前只在国服卫月上测试过。",
-    "CanUnloadAsync": false
+    "CanUnloadAsync": false,
+    "IconUrl": "https://raw.githubusercontent.com/JackyWilliam/DalamudActCompatRepo/main/ffui-logo-512.png"
   }
 ]
