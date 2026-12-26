@@ -56,5 +56,24 @@
     "Changelog": "v0.7.55.2401 Based on upstream 0.7.55.24. Updated two native signatures that no longer resolve on client 2026.11.25 and made the plugin fail to load; disabled an unused status hook whose signature is outdated. Not yet verified in game.",
     "CanUnloadAsync": false,
     "IconUrl": "https://raw.githubusercontent.com/JackyWilliam/NewFolder3/main/icon.png"
+  },
+  {
+    "Author": "raynording",
+    "Name": "FFUI",
+    "InternalName": "EorzeaUi",
+    "AssemblyVersion": "0.6.8.0",
+    "Description": "用你本机游戏里的界面贴图绘制卫月窗口的边框、按钮、进度条、下拉栏、标签页、复选框和滑条，外观与 DACT 的艾欧泽亚皮肤一致；并重新排版插件安装器、卫月设置、日志窗口和标题菜单。按 Ctrl+Shift+T 打开快捷搜索，查找插件、设置和命令；装了 DACT 时也能直接调用它的功能。输入 /ffui 开关。目前只在国服卫月上测试过。",
+    "Punchline": "把所有卫月窗口换成 FF14 原版界面的样子",
+    "RepoUrl": "https://github.com/JackyWilliam/DalamudActCompat",
+    "ApplicableVersion": "any",
+    "MinimumDalamudVersion": "15.0.0",
+    "DalamudApiLevel": 15,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/ffui-v0.6.8.0/EorzeaUi-0.6.8.0.zip",
+    "DownloadLinkUpdate": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/ffui-v0.6.8.0/EorzeaUi-0.6.8.0.zip",
+    "LastUpdate": 1798299645566,
+    "Changelog": "v0.6.8.0 首次发布：卫月和其他插件的窗口换成 FF14 原版界面的样子；插件安装器、卫月设置、日志窗口和标题菜单重新排版；快捷搜索（Ctrl+Shift+T）能找插件、设置和命令，认拼音，也能调用 DACT 的功能；文字按底色自动换深浅。目前只在国服卫月上测试过。",
+    "CanUnloadAsync": false
   }
 ]
