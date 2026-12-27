@@ -4,7 +4,7 @@ Custom Dalamud repository for DACT.
 
 此仓库同时提供独立卫月插件 **DACT 修复工具**。安装了错误编号 4.4.0.0 的用户可在 `/xlplugins` 搜索安装，停用 DACT 主插件后点击修复，完成后重启一次游戏并重新启用 DACT。工具保留配置并备份旧安装；[详细说明](https://github.com/JackyWilliam/DalamudActCompat/tree/main/tools/DACT.Repair)。它是游戏内插件，不需要运行外部软件。
 
-另有独立卫月插件 **FFUI**：把卫月和其他插件的窗口换成 FF14 原版界面的样子，并带一个快捷搜索（默认 Ctrl+Shift+T）。在 `/xlplugins` 搜索 FFUI 安装，输入 `/ffui` 开关。不装 DACT 也能用。目前只在国服卫月上测试过。[源码](https://github.com/JackyWilliam/EorzeaUi)以 AGPL-3.0 公开。
+另有独立卫月插件 **FFUI**：把卫月和其他插件的窗口换成 FF14 原版界面的样子，并带一个快捷搜索（默认 Ctrl+Shift+T）。在 `/xlplugins` 搜索 FFUI 安装，输入 `/ffui` 开关。不装 DACT 也能用。国服和国际服通用，自动识别，文字支持卫月的全部 11 种语言；国际服目前只做过离线检查。[源码](https://github.com/JackyWilliam/EorzeaUi)以 AGPL-3.0 公开。
 
 Users add this raw URL in Dalamud:
 
