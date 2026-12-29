@@ -61,7 +61,7 @@
     "Author": "raynording",
     "Name": "FFUI",
     "InternalName": "EorzeaUi",
-    "AssemblyVersion": "0.8.0.1",
+    "AssemblyVersion": "0.8.1.0",
     "Description": "用你本机游戏里的界面贴图绘制卫月窗口的边框、按钮、进度条、下拉栏、标签页、复选框和滑条，外观与 DACT 的艾欧泽亚皮肤一致；并重新排版插件安装器、卫月设置、日志窗口和标题菜单。按 Ctrl+Shift+T 打开快捷搜索，查找插件、设置和命令；装了 DACT 时也能直接调用它的功能。输入 /ffui 开关。国服和国际服卫月都能用，会自动识别；文字跟随卫月的界面语言。国际服刚开始支持，遇到问题请反馈。\n\nDraws Dalamud windows with the interface textures from your own game files, and redesigns the plugin installer, Dalamud settings, log and title menu. Press Ctrl+Shift+T for Quick Search to find plugins, settings and commands. Type /ffui to turn it on or off. Text follows your Dalamud language.",
     "Punchline": "把所有卫月窗口换成 FF14 原版界面的样子 · FF14-style look for every Dalamud window",
     "RepoUrl": "https://github.com/JackyWilliam/DalamudActCompat",
@@ -70,10 +70,10 @@
     "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/ffui-v0.8.0.1/EorzeaUi-0.8.0.1.zip",
-    "DownloadLinkUpdate": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/ffui-v0.8.0.1/EorzeaUi-0.8.0.1.zip",
-    "LastUpdate": 1798363836527,
-    "Changelog": "v0.8.0.1：修复国际服更新插件时游戏可能卡死的问题。国际服用户请先单独更新 FFUI，再更新其他插件。国服不受影响。\n\nFixed a possible game freeze while updating plugins on the global version of Dalamud. Please update FFUI on its own first, then your other plugins.",
+    "DownloadLinkInstall": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/ffui-v0.8.1.0/EorzeaUi-0.8.1.0.zip",
+    "DownloadLinkUpdate": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/ffui-v0.8.1.0/EorzeaUi-0.8.1.0.zip",
+    "LastUpdate": 1798541014258,
+    "Changelog": "v0.8.1.0：修复国服卫月更新到 15.0.5.0 以后，插件安装器变回自带排版的问题；批量更新时显示进度；修复部分窄按钮被画成圆形。国服需要卫月 15.0.5.0 或更新的版本。\n\nRestored the FFUI plugin installer layout on the Chinese version of Dalamud 15.0.5.0. Fixed some narrow text buttons being drawn as circles.",
     "CanUnloadAsync": false,
     "IconUrl": "https://raw.githubusercontent.com/JackyWilliam/DalamudActCompatRepo/main/ffui-logo-512.png"
   }
