@@ -1,12 +1,12 @@
 [
   {
-    "Author": "raynording",
+    "Author": "肥肥皇帝",
     "Name": "DACT",
     "InternalName": "DalamudActCompat",
     "AssemblyVersion": "1.0.3.2",
     "TestingAssemblyVersion": null,
     "Description": "Self-contained ACT-compatible host with embedded FFXIV_ACT_Plugin, OverlayPlugin, optional plugin packages, and recoverable factory reset.",
-    "Punchline": "In-game ACT-compatible parsing platform foundation.",
+    "Punchline": "游戏内的全功能ACT",
     "RepoUrl": "https://github.com/JackyWilliam/DalamudActCompat",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -20,7 +20,7 @@
     "IconUrl": "https://raw.githubusercontent.com/JackyWilliam/DalamudActCompatRepo/main/dact-logo-512.png"
   },
   {
-    "Author": "raynording",
+    "Author": "肥肥皇帝",
     "Name": "DACT 修复工具",
     "InternalName": "DalamudActCompatRepair",
     "AssemblyVersion": "0.1.0.0",
@@ -58,7 +58,7 @@
     "IconUrl": "https://raw.githubusercontent.com/JackyWilliam/NewFolder3/main/icon.png"
   },
   {
-    "Author": "raynording",
+    "Author": "肥肥皇帝",
     "Name": "FFUI",
     "InternalName": "EorzeaUi",
     "AssemblyVersion": "0.8.1.0",
