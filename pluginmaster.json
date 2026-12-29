@@ -61,7 +61,7 @@
     "Author": "肥肥皇帝",
     "Name": "FFUI",
     "InternalName": "EorzeaUi",
-    "AssemblyVersion": "0.8.1.0",
+    "AssemblyVersion": "0.8.1.1",
     "Description": "用你本机游戏里的界面贴图绘制卫月窗口的边框、按钮、进度条、下拉栏、标签页、复选框和滑条，外观与 DACT 的艾欧泽亚皮肤一致；并重新排版插件安装器、卫月设置、日志窗口和标题菜单。按 Ctrl+Shift+T 打开快捷搜索，查找插件、设置和命令；装了 DACT 时也能直接调用它的功能。输入 /ffui 开关。国服和国际服卫月都能用，会自动识别；文字跟随卫月的界面语言。国际服刚开始支持，遇到问题请反馈。\n\nDraws Dalamud windows with the interface textures from your own game files, and redesigns the plugin installer, Dalamud settings, log and title menu. Press Ctrl+Shift+T for Quick Search to find plugins, settings and commands. Type /ffui to turn it on or off. Text follows your Dalamud language.",
     "Punchline": "把所有卫月窗口换成 FF14 原版界面的样子 · FF14-style look for every Dalamud window",
     "RepoUrl": "https://github.com/JackyWilliam/DalamudActCompat",
@@ -70,10 +70,10 @@
     "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/ffui-v0.8.1.0/EorzeaUi-0.8.1.0.zip",
-    "DownloadLinkUpdate": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/ffui-v0.8.1.0/EorzeaUi-0.8.1.0.zip",
-    "LastUpdate": 1798541014258,
-    "Changelog": "v0.8.1.0：修复国服卫月更新到 15.0.5.0 以后，插件安装器变回自带排版的问题；批量更新时显示进度；修复部分窄按钮被画成圆形。国服需要卫月 15.0.5.0 或更新的版本。\n\nRestored the FFUI plugin installer layout on the Chinese version of Dalamud 15.0.5.0. Fixed some narrow text buttons being drawn as circles.",
+    "DownloadLinkInstall": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/ffui-v0.8.1.1/EorzeaUi-0.8.1.1.zip",
+    "DownloadLinkUpdate": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/ffui-v0.8.1.1/EorzeaUi-0.8.1.1.zip",
+    "LastUpdate": 1798561978151,
+    "Changelog": "v0.8.1.1：修复国服卫月更新到 26-12-29-02 以后，FFUI 整个加载失败的问题；以后卫月再改内部时，只有对不上的窗口会暂时用回卫月自带的样子，其余照常。国际服的界面没有变化。\n\nFixed FFUI failing to load after the 26-12-29-02 update of the Chinese version of Dalamud. If a future Dalamud update changes one window, only that window goes back to its original look.",
     "CanUnloadAsync": false,
     "IconUrl": "https://raw.githubusercontent.com/JackyWilliam/DalamudActCompatRepo/main/ffui-logo-512.png"
   }
