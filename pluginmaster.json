@@ -76,5 +76,24 @@
     "Changelog": "v0.8.1.1：修复国服卫月更新到 26-12-29-02 以后，FFUI 整个加载失败的问题；以后卫月再改内部时，只有对不上的窗口会暂时用回卫月自带的样子，其余照常。国际服的界面没有变化。\n\nFixed FFUI failing to load after the 26-12-29-02 update of the Chinese version of Dalamud. If a future Dalamud update changes one window, only that window goes back to its original look.",
     "CanUnloadAsync": false,
     "IconUrl": "https://raw.githubusercontent.com/JackyWilliam/DalamudActCompatRepo/main/ffui-logo-512.png"
+  },
+  {
+    "Author": "肥肥皇帝",
+    "Name": "探路者",
+    "InternalName": "Pathfinder",
+    "AssemblyVersion": "0.3.2.0",
+    "Description": "在地图上插旗，它自己过去：走、骑、飞、潜水、换图、传送、城内水晶、住宅区、换服务器都会。输入 /pathfinder 打开窗口。其他插件也可以叫它赶路。副本里不能用。别的玩家看得见你在自动跑，有被举报的风险，用不用请自己决定。国际服还没有在游戏里测过，界面只有中文。 Set a flag on the map and it takes you there. Chinese UI only; not yet tested in game on the global version.",
+    "Punchline": "在地图上插旗，它自己过去",
+    "RepoUrl": "https://github.com/JackyWilliam/DalamudActCompatRepo",
+    "ApplicableVersion": "any",
+    "MinimumDalamudVersion": "15.0.0",
+    "DalamudApiLevel": 15,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/pathfinder-v0.3.2.0/Pathfinder-0.3.2.0.zip",
+    "DownloadLinkUpdate": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/pathfinder-v0.3.2.0/Pathfinder-0.3.2.0.zip",
+    "LastUpdate": 1798709608794,
+    "Changelog": "v0.3.2.0：第一次公开发布。在地图上插旗，它自己走、骑、飞、潜水、换图、传送过去；也能去住宅区、回自己的房子、换服务器。其他插件可以通过接口叫它赶路，文档在库链仓库里。",
+    "CanUnloadAsync": false
   }
 ]
