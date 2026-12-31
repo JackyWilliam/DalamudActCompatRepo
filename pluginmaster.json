@@ -94,6 +94,7 @@
     "DownloadLinkUpdate": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/pathfinder-v0.3.2.0/Pathfinder-0.3.2.0.zip",
     "LastUpdate": 1798709608794,
     "Changelog": "v0.3.2.0：第一次公开发布。在地图上插旗，它自己走、骑、飞、潜水、换图、传送过去；也能去住宅区、回自己的房子、换服务器。其他插件可以通过接口叫它赶路，文档在库链仓库里。",
-    "CanUnloadAsync": false
+    "CanUnloadAsync": false,
+    "IconUrl": "https://raw.githubusercontent.com/JackyWilliam/DalamudActCompatRepo/main/pathfinder-logo-512.png"
   }
 ]
