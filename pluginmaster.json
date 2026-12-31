@@ -81,7 +81,7 @@
     "Author": "肥肥皇帝",
     "Name": "探路者",
     "InternalName": "TanLuZhe",
-    "AssemblyVersion": "0.4.2.0",
+    "AssemblyVersion": "0.4.3.0",
     "Description": "是谁在滑索上飞行？我！这是一个帮你寻路的小插件，仅此而已。但是支持房区传送uwu",
     "Punchline": "是谁在滑索上飞行？我！这是一个帮你寻路的小插件，仅此而已。但是支持房区传送uwu",
     "RepoUrl": "https://github.com/JackyWilliam/DalamudActCompatRepo",
@@ -90,10 +90,10 @@
     "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/tanluzhe-v0.4.2.0/TanLuZhe-0.4.2.0.zip",
-    "DownloadLinkUpdate": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/tanluzhe-v0.4.2.0/TanLuZhe-0.4.2.0.zip",
-    "LastUpdate": 1798734298246,
-    "Changelog": "v0.4.2.0：新月岛、优雷卡、博兹雅、扎杜诺尔、云冠群岛、宇宙探索、无名岛里也能带路了，只去同一张图里的地方；大地图算路更快。装的是 0.3.2.0 或 0.4.0.0 的不会自动更新：请先删掉旧的“探路者”，再装这个，设置会留着。",
+    "DownloadLinkInstall": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/tanluzhe-v0.4.3.0/TanLuZhe-0.4.3.0.zip",
+    "DownloadLinkUpdate": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/tanluzhe-v0.4.3.0/TanLuZhe-0.4.3.0.zip",
+    "LastUpdate": 1798737357731,
+    "Changelog": "v0.4.3.0：设置里新增“城里边走边跳”和“城里赶路用速行”两个开关，默认都关；以前会自动按速行，现在要自己打开。打开速行以后，刚切完职业先等 1 到 3 秒再按。装的是 0.3.2.0 或 0.4.0.0 的不会自动更新：请先删掉旧的“探路者”，再装这个，设置会留着。",
     "CanUnloadAsync": false,
     "IconUrl": "https://raw.githubusercontent.com/JackyWilliam/DalamudActCompatRepo/main/pathfinder-logo-512.png"
   }
