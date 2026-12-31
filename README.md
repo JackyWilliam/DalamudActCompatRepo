@@ -6,7 +6,7 @@ Custom Dalamud repository for DACT.
 
 另有独立卫月插件 **FFUI**：把卫月和其他插件的窗口换成 FF14 原版界面的样子，并带一个快捷搜索（默认 Ctrl+Shift+T）。在 `/xlplugins` 搜索 FFUI 安装，输入 `/ffui` 开关。不装 DACT 也能用。国服和国际服通用，自动识别，文字支持卫月的全部 11 种语言；国际服刚开始支持，遇到问题请反馈。[源码](https://github.com/JackyWilliam/EorzeaUi)以 AGPL-3.0 公开。
 
-另有独立卫月插件 **探路者**（内部名 Wayfinder，0.4.0.0 以前叫 Pathfinder）：在地图上插旗，它自己走、骑、飞、潜水、换图、传送过去，也能去住宅区、回自己的房子、换服务器。在 `/xlplugins` 搜索“探路者”安装，输入 `/wayfinder` 打开。副本里不能用；别的玩家看得见你在自动跑，有被举报的风险。国际服还没有在游戏里测过，界面只有中文。其他插件的作者看这里：[接口文档](https://github.com/JackyWilliam/Pathfinder-API)。
+另有独立卫月插件 **探路者**（内部名 TanLuZhe，以前叫过 Pathfinder 和 Wayfinder）：在地图上插旗，它自己走、骑、飞、潜水、换图、传送过去，也能去住宅区、回自己的房子、换服务器。在 `/xlplugins` 搜索“探路者”安装，输入 `/findaway` 打开。副本里不能用；别的玩家看得见你在自动跑，有被举报的风险。国际服还没有在游戏里测过，界面只有中文。其他插件的作者看这里：[接口文档](https://github.com/JackyWilliam/Pathfinder-API)。
 
 Users add this raw URL in Dalamud:
 
