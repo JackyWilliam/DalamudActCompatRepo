@@ -81,7 +81,7 @@
     "Author": "肥肥皇帝",
     "Name": "探路者",
     "InternalName": "TanLuZhe",
-    "AssemblyVersion": "0.5.2.0",
+    "AssemblyVersion": "0.5.4.0",
     "Description": "是谁在滑索上飞行？我！这是一个帮你寻路的小插件，仅此而已。但是支持房区传送uwu",
     "Punchline": "是谁在滑索上飞行？我！这是一个帮你寻路的小插件，仅此而已。但是支持房区传送uwu",
     "RepoUrl": "https://github.com/JackyWilliam/DalamudActCompatRepo",
@@ -90,10 +90,10 @@
     "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/tanluzhe-v0.5.2.0/TanLuZhe-0.5.2.0.zip",
-    "DownloadLinkUpdate": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/tanluzhe-v0.5.2.0/TanLuZhe-0.5.2.0.zip",
-    "LastUpdate": 1798798590866,
-    "Changelog": "v0.5.2.0：修复代替别的插件时，Gathering Log Helper 一走就停、AutoDuty 卡在海都大水晶旁。“一直等待导航网格”还没找到原因，碰到请把卫月日志发来。装的是 0.3.2.0 或 0.4.0.0 的不会自动更新：请先删掉旧的“探路者”，再装这个，设置会留着。",
+    "DownloadLinkInstall": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/tanluzhe-v0.5.4.0/TanLuZhe-0.5.4.0.zip",
+    "DownloadLinkUpdate": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/tanluzhe-v0.5.4.0/TanLuZhe-0.5.4.0.zip",
+    "LastUpdate": 1798807845543,
+    "Changelog": "v0.5.4.0：右键别的玩家可以跟着他走；跨服、点水晶不再干等，快慢能在设置里调。修复 GatherBuddy Reborn 在黑风海找不到路、在斜坡上下不了坐骑。装的是 0.3.2.0 或 0.4.0.0 的不会自动更新：请先删掉旧的“探路者”，再装这个，设置会留着。",
     "CanUnloadAsync": false,
     "IconUrl": "https://raw.githubusercontent.com/JackyWilliam/DalamudActCompatRepo/main/pathfinder-logo-512.png"
   }
