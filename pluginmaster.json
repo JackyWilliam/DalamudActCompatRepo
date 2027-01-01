@@ -81,7 +81,7 @@
     "Author": "肥肥皇帝",
     "Name": "探路者",
     "InternalName": "TanLuZhe",
-    "AssemblyVersion": "0.5.0.0",
+    "AssemblyVersion": "0.5.1.0",
     "Description": "是谁在滑索上飞行？我！这是一个帮你寻路的小插件，仅此而已。但是支持房区传送uwu",
     "Punchline": "是谁在滑索上飞行？我！这是一个帮你寻路的小插件，仅此而已。但是支持房区传送uwu",
     "RepoUrl": "https://github.com/JackyWilliam/DalamudActCompatRepo",
@@ -90,10 +90,10 @@
     "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/tanluzhe-v0.5.0.0/TanLuZhe-0.5.0.0.zip",
-    "DownloadLinkUpdate": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/tanluzhe-v0.5.0.0/TanLuZhe-0.5.0.0.zip",
-    "LastUpdate": 1798794381034,
-    "Changelog": "v0.5.0.0：能自己挑坐骑了。设置里可以点亮“代替寻路插件”（vnavmesh、MappingTheRealm、Navex）和“代替传送插件”（Lifestream），需要它们的插件就改由探路者来做，默认都关着，副本里除外。替别的插件走时，窗口和气泡也会显示。装的是 0.3.2.0 或 0.4.0.0 的不会自动更新：请先删掉旧的“探路者”，再装这个，设置会留着。",
+    "DownloadLinkInstall": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/tanluzhe-v0.5.1.0/TanLuZhe-0.5.1.0.zip",
+    "DownloadLinkUpdate": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/tanluzhe-v0.5.1.0/TanLuZhe-0.5.1.0.zip",
+    "LastUpdate": 1798796145361,
+    "Changelog": "v0.5.1.0：代替 vnavmesh、MappingTheRealm、Navex、Lifestream 时，会先看装没装的插件也认得到了，例如 Questionable、Gathering Log Helper；熄灭就恢复原样。修复别的插件叫它赶路时，中途气泡写“没在赶路”。装的是 0.3.2.0 或 0.4.0.0 的不会自动更新：请先删掉旧的“探路者”，再装这个，设置会留着。",
     "CanUnloadAsync": false,
     "IconUrl": "https://raw.githubusercontent.com/JackyWilliam/DalamudActCompatRepo/main/pathfinder-logo-512.png"
   }
