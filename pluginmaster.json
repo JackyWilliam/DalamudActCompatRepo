@@ -81,7 +81,7 @@
     "Author": "肥肥皇帝",
     "Name": "探路者",
     "InternalName": "TanLuZhe",
-    "AssemblyVersion": "0.5.13.0",
+    "AssemblyVersion": "0.5.14.0",
     "Description": "是谁在滑索上飞行？我！这是一个帮你寻路的小插件，仅此而已。但是支持房区传送uwu",
     "Punchline": "是谁在滑索上飞行？我！这是一个帮你寻路的小插件，仅此而已。但是支持房区传送uwu",
     "RepoUrl": "https://github.com/JackyWilliam/DalamudActCompatRepo",
@@ -90,10 +90,10 @@
     "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/tanluzhe-v0.5.13.0/TanLuZhe-0.5.13.0.zip",
-    "DownloadLinkUpdate": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/tanluzhe-v0.5.13.0/TanLuZhe-0.5.13.0.zip",
-    "LastUpdate": 1798878414249,
-    "Changelog": "v0.5.13.0：修好代替 Navex 时采集插件悬在半空不走、飞着换路会先掉头。设置页重做，两栏全摊开；游戏的八套界面主题都跟着换；选服务器改成能搜的抽屉；气泡可以换成液态玻璃（默认不开）；/findaway home 传送回自己的房子。这一版没有在游戏里测过。装的是 0.3.2.0 或 0.4.0.0 的不会自动更新：请先删掉旧的“探路者”，再装这个，设置会留着。",
+    "DownloadLinkInstall": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/tanluzhe-v0.5.14.0/TanLuZhe-0.5.14.0.zip",
+    "DownloadLinkUpdate": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/tanluzhe-v0.5.14.0/TanLuZhe-0.5.14.0.zip",
+    "LastUpdate": 1798901031302,
+    "Changelog": "v0.5.14.0：修好过图时偶尔崩溃、用 Omni 点图标快到时卡住十几秒、DR 自动扫描恶名精英开了不动、Omni 和 DR 走不到摊位里的商人、插旗和 Omni 点图标说走不到、代替了 Navex 却还说要开 Navex、无限城古堡过不了拱门、点游戏地图没反应、边走边跳一顿一顿的、同一座城里赶路先绕回大水晶、预估时间不准。优雷卡、博兹雅、扎杜诺尔、新月岛、天穹街里的水晶能用了；新加侧边悬浮窗，水晶旁边会分出换服务器、去住宅区、城内传送的小球，列哪些传送点能自己挑；悬浮窗这一版会给所有人打开一次，不想要的在设置里关掉；液态玻璃能调不透明度；共用的登录换了地方放，不用重新登录。好几处修复还没在游戏里试过，国际服也没试过，详细的写在发布页上。装的是 0.3.2.0 或 0.4.0.0 的不会自动更新：请先删掉旧的“探路者”，再装这个，设置会留着。",
     "CanUnloadAsync": false,
     "IconUrl": "https://raw.githubusercontent.com/JackyWilliam/DalamudActCompatRepo/main/pathfinder-logo-512.png"
   }
