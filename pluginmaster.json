@@ -5,7 +5,7 @@
     "InternalName": "DalamudActCompat",
     "AssemblyVersion": "1.0.6.1",
     "TestingAssemblyVersion": null,
-    "Description": "Self-contained ACT-compatible host with embedded FFXIV_ACT_Plugin, OverlayPlugin, optional plugin packages, and recoverable factory reset.",
+    "Description": "不用另开 ACT，在游戏里就能看 DPS、用 Cactbot 悬浮窗和触发器。支持 Triggernometry、鲶鱼精邮差、FoxTTS、抹茶等常用扩展，还有战斗记录、狩猎情报、好友聊天和多款皮肤。完全免费，首次使用需要用激活码注册账号。输入 /actcompat 打开。",
     "Punchline": "游戏内的全功能ACT",
     "RepoUrl": "https://github.com/JackyWilliam/DalamudActCompat",
     "ApplicableVersion": "any",
