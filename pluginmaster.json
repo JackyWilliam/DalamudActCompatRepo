@@ -81,7 +81,7 @@
     "Author": "肥肥皇帝",
     "Name": "探路者",
     "InternalName": "TanLuZhe",
-    "AssemblyVersion": "0.5.7.0",
+    "AssemblyVersion": "0.5.8.0",
     "Description": "是谁在滑索上飞行？我！这是一个帮你寻路的小插件，仅此而已。但是支持房区传送uwu",
     "Punchline": "是谁在滑索上飞行？我！这是一个帮你寻路的小插件，仅此而已。但是支持房区传送uwu",
     "RepoUrl": "https://github.com/JackyWilliam/DalamudActCompatRepo",
@@ -90,10 +90,10 @@
     "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/tanluzhe-v0.5.7.0/TanLuZhe-0.5.7.0.zip",
-    "DownloadLinkUpdate": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/tanluzhe-v0.5.7.0/TanLuZhe-0.5.7.0.zip",
-    "LastUpdate": 1798861815634,
-    "Changelog": "v0.5.7.0：修复扎杜诺尔高原、法恩娜行星常说“试过的路都走不通”。新增跟随的命令，可以写进宏：/findaway follow 跟着选中的玩家走，后面也能写 <2> 这类占位符或者名字，停下用 /findaway stop。这一版没有在游戏里测过。装的是 0.3.2.0 或 0.4.0.0 的不会自动更新：请先删掉旧的“探路者”，再装这个，设置会留着。",
+    "DownloadLinkInstall": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/tanluzhe-v0.5.8.0/TanLuZhe-0.5.8.0.zip",
+    "DownloadLinkUpdate": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/tanluzhe-v0.5.8.0/TanLuZhe-0.5.8.0.zip",
+    "LastUpdate": 1798864302570,
+    "Changelog": "v0.5.8.0：修复和 BossMod、BMR 抢走位：带路时它们不动，打起来了探路者就让开。设置里新增两项：自己走满 5 秒就取消带路（默认打开，可以关）、离终点几米就算到（默认不填）。这一版没有在游戏里测过。装的是 0.3.2.0 或 0.4.0.0 的不会自动更新：请先删掉旧的“探路者”，再装这个，设置会留着。",
     "CanUnloadAsync": false,
     "IconUrl": "https://raw.githubusercontent.com/JackyWilliam/DalamudActCompatRepo/main/pathfinder-logo-512.png"
   }
