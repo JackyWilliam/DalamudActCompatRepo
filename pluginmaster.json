@@ -81,7 +81,7 @@
     "Author": "肥肥皇帝",
     "Name": "探路者",
     "InternalName": "TanLuZhe",
-    "AssemblyVersion": "0.5.14.2",
+    "AssemblyVersion": "0.5.14.3",
     "Description": "是谁在滑索上飞行？我！这是一个帮你寻路的小插件，仅此而已。但是支持房区传送uwu",
     "Punchline": "是谁在滑索上飞行？我！这是一个帮你寻路的小插件，仅此而已。但是支持房区传送uwu",
     "RepoUrl": "https://github.com/JackyWilliam/DalamudActCompatRepo",
@@ -90,10 +90,10 @@
     "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/tanluzhe-v0.5.14.2/TanLuZhe-0.5.14.2.zip",
-    "DownloadLinkUpdate": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/tanluzhe-v0.5.14.2/TanLuZhe-0.5.14.2.zip",
-    "LastUpdate": 1798905238519,
-    "Changelog": "v0.5.14.2：修好指引没看完就进副本时，悬浮窗缩不回去；选服务器时不再列出已经没有了的亚马乌罗提；侧边悬浮窗不再一碰就弹出来，鼠标停一下才滑出来，路过的不会打开，点一下马上开；这几处还没在游戏里试过。0.5.14.1 起，代替 Navex、vnavmesh 或 Lifestream 时，它们的聊天命令也听得懂。装的是 0.3.2.0 或 0.4.0.0 的不会自动更新：请先删掉旧的“探路者”，再装这个，设置会留着。",
+    "DownloadLinkInstall": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/tanluzhe-v0.5.14.3/TanLuZhe-0.5.14.3.zip",
+    "DownloadLinkUpdate": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/tanluzhe-v0.5.14.3/TanLuZhe-0.5.14.3.zip",
+    "LastUpdate": 1798906845851,
+    "Changelog": "v0.5.14.3：修好去水里的东西时传送走绕一大圈，例如在红玉海做甲人族的蛮族任务，一下水又传回黄金港；别的插件让探路者去一个站不进去的点时，会停在旁边五米以内；这一版还没在游戏里试过。装的是 0.3.2.0 或 0.4.0.0 的不会自动更新：请先删掉旧的“探路者”，再装这个，设置会留着。",
     "CanUnloadAsync": false,
     "IconUrl": "https://raw.githubusercontent.com/JackyWilliam/DalamudActCompatRepo/main/pathfinder-logo-512.png"
   }
