@@ -81,7 +81,7 @@
     "Author": "肥肥皇帝",
     "Name": "探路者",
     "InternalName": "TanLuZhe",
-    "AssemblyVersion": "0.5.11.0",
+    "AssemblyVersion": "0.5.12.0",
     "Description": "是谁在滑索上飞行？我！这是一个帮你寻路的小插件，仅此而已。但是支持房区传送uwu",
     "Punchline": "是谁在滑索上飞行？我！这是一个帮你寻路的小插件，仅此而已。但是支持房区传送uwu",
     "RepoUrl": "https://github.com/JackyWilliam/DalamudActCompatRepo",
@@ -90,10 +90,10 @@
     "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/tanluzhe-v0.5.11.0/TanLuZhe-0.5.11.0.zip",
-    "DownloadLinkUpdate": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/tanluzhe-v0.5.11.0/TanLuZhe-0.5.11.0.zip",
-    "LastUpdate": 1798874091369,
-    "Changelog": "v0.5.11.0：修好开着“代替寻路插件”时 Omni 报错、ICE 认不出，Questionable 蛮族任务走不到，用 Omni 清理以后掉登录。新增反馈（设置旁边的气泡按钮）、点地图图标就能去、点水晶直接传送（默认关）、躲开路上的怪（默认关）、/findaway go <t> 去选中的目标、/findaway reset 重置悬浮窗。这一版没有在游戏里测过。装的是 0.3.2.0 或 0.4.0.0 的不会自动更新：请先删掉旧的“探路者”，再装这个，设置会留着。",
+    "DownloadLinkInstall": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/tanluzhe-v0.5.12.0/TanLuZhe-0.5.12.0.zip",
+    "DownloadLinkUpdate": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/tanluzhe-v0.5.12.0/TanLuZhe-0.5.12.0.zip",
+    "LastUpdate": 1798875223968,
+    "Changelog": "v0.5.12.0：国服、国际服都玩的，用 Omni 清理以后，登录不会再放错服。上一版修好开着“代替寻路插件”时 Omni 报错、ICE 认不出，Questionable 蛮族任务走不到；新增反馈（设置旁边的气泡按钮）、点地图图标就能去、点水晶直接传送（默认关）、躲开路上的怪（默认关）、/findaway go <t> 去选中的目标。这两版都没有在游戏里测过。装的是 0.3.2.0 或 0.4.0.0 的不会自动更新：请先删掉旧的“探路者”，再装这个，设置会留着。",
     "CanUnloadAsync": false,
     "IconUrl": "https://raw.githubusercontent.com/JackyWilliam/DalamudActCompatRepo/main/pathfinder-logo-512.png"
   }
