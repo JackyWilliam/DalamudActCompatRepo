@@ -81,7 +81,7 @@
     "Author": "肥肥皇帝",
     "Name": "探路者",
     "InternalName": "TanLuZhe",
-    "AssemblyVersion": "0.5.9.0",
+    "AssemblyVersion": "0.5.10.0",
     "Description": "是谁在滑索上飞行？我！这是一个帮你寻路的小插件，仅此而已。但是支持房区传送uwu",
     "Punchline": "是谁在滑索上飞行？我！这是一个帮你寻路的小插件，仅此而已。但是支持房区传送uwu",
     "RepoUrl": "https://github.com/JackyWilliam/DalamudActCompatRepo",
@@ -90,10 +90,10 @@
     "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/tanluzhe-v0.5.9.0/TanLuZhe-0.5.9.0.zip",
-    "DownloadLinkUpdate": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/tanluzhe-v0.5.9.0/TanLuZhe-0.5.9.0.zip",
-    "LastUpdate": 1798866617491,
-    "Changelog": "v0.5.9.0：窗口里“到了”那句话 7 秒后自己收掉，不再一直挂着。上一版修了和 BossMod、BMR 抢走位，设置里新增“自己走太久就取消带路”（默认打开，可以关）和“离终点几米就算到”。这两版都没有在游戏里测过。装的是 0.3.2.0 或 0.4.0.0 的不会自动更新：请先删掉旧的“探路者”，再装这个，设置会留着。",
+    "DownloadLinkInstall": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/tanluzhe-v0.5.10.0/TanLuZhe-0.5.10.0.zip",
+    "DownloadLinkUpdate": "https://github.com/JackyWilliam/DalamudActCompatRepo/releases/download/tanluzhe-v0.5.10.0/TanLuZhe-0.5.10.0.zip",
+    "LastUpdate": 1798867976827,
+    "Changelog": "v0.5.10.0：窗口的铜边和游戏自己的窗口一样，点着才有，点到外面就没。前两版修了和 BossMod、BMR 抢走位，新增“自己走太久就取消带路”（默认打开，可以关）和“离终点几米就算到”，“到了”那句话 7 秒后自己收掉。这几版都没有在游戏里测过。装的是 0.3.2.0 或 0.4.0.0 的不会自动更新：请先删掉旧的“探路者”，再装这个，设置会留着。",
     "CanUnloadAsync": false,
     "IconUrl": "https://raw.githubusercontent.com/JackyWilliam/DalamudActCompatRepo/main/pathfinder-logo-512.png"
   }
